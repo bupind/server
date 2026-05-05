@@ -1,0 +1,200 @@
+[
+  {
+    "asset": "USDx:GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
+    "liquidity": 2656.6298482452644,
+    "volume_usd": 1587.558550837733,
+    "pool_type": "stable",
+    "turnover": 0.597584,
+    "score": 1.3068,
+    "hop_count": 1
+  },
+  {
+    "asset": "ZUSD:GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB",
+    "liquidity": 226.03262321658192,
+    "volume_usd": 45.00448506008152,
+    "pool_type": "stable",
+    "turnover": 0.199106,
+    "score": 1.1435,
+    "hop_count": 1
+  },
+  {
+    "asset": "BLUB:GDERSSCKJQPPXUQOZIOXGRVAGNLVPVZCJ2MAX7RCMVMWGRPVAEG7XGTK",
+    "liquidity": 7969.774948669142,
+    "volume_usd": 3314.2599308890262,
+    "pool_type": "stable",
+    "turnover": 0.415854,
+    "score": 1.1412,
+    "hop_count": 2
+  },
+  {
+    "asset": "EURx:GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
+    "liquidity": 89.04097692143316,
+    "volume_usd": 41.03269803180644,
+    "pool_type": "constant_product",
+    "turnover": 0.460829,
+    "score": 1.0171,
+    "hop_count": 2
+  },
+  {
+    "asset": "ACT:GAHHULDPDVGB5WS5PH7BCGLJ7ZHECDBIIMKB62UPVDUOCHNFL7HX3FS7",
+    "liquidity": 151.22822116742327,
+    "volume_usd": 10.954281311382841,
+    "pool_type": "constant_product",
+    "turnover": 0.072435,
+    "score": 0.5454,
+    "hop_count": 1
+  },
+  {
+    "asset": "XRF:GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF",
+    "liquidity": 24197.329738558186,
+    "volume_usd": 1240.7347571472264,
+    "pool_type": "constant_product",
+    "turnover": 0.051276,
+    "score": 0.4446,
+    "hop_count": 1
+  },
+  {
+    "asset": "CETES:GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
+    "liquidity": 2333246.1856031306,
+    "volume_usd": 5283.197319269535,
+    "pool_type": "constant_product",
+    "turnover": 0.002264,
+    "score": 0.3017,
+    "hop_count": 1
+  },
+  {
+    "asset": "SHX:GDSTRSHXHGJ7ZIVRBXEYE5Q74XUVCUSEKEBR7UCHEUUEK72N7I7KJ6JH",
+    "liquidity": 365354.1911541868,
+    "volume_usd": 4548.009626518102,
+    "pool_type": "constant_product",
+    "turnover": 0.012448,
+    "score": 0.2962,
+    "hop_count": 1
+  },
+  {
+    "asset": "ETH:GBFXOHVAS43OIWNIO7XLRJAHT3BICFEIKOJLZVXNT572MISM4CMGSOCC",
+    "liquidity": 543237.397199145,
+    "volume_usd": 3697.1102193686334,
+    "pool_type": "constant_product",
+    "turnover": 0.006806,
+    "score": 0.2939,
+    "hop_count": 1
+  },
+  {
+    "asset": "USDM:GDHDC4GBNPMENZAOBB4NCQ25TGZPDRK6ZGWUGSI22TVFATOLRPSUUSDM",
+    "liquidity": 1015.4203203995756,
+    "volume_usd": 41.62760883939122,
+    "pool_type": "stable",
+    "turnover": 0.040995,
+    "score": 0.29,
+    "hop_count": 1
+  },
+  {
+    "asset": "EURC:GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2",
+    "liquidity": 102637.10200182216,
+    "volume_usd": 190.81584141583056,
+    "pool_type": "constant_product",
+    "turnover": 0.001859,
+    "score": 0.2517,
+    "hop_count": 1
+  },
+  {
+    "asset": "oUSD:GBIWJGAOSFC4KUPHXM573TKTWHMI7VW7D4GCHYZYH243Q6HVBV7ORBIT",
+    "liquidity": 370.57346098874035,
+    "volume_usd": 13.26763784107381,
+    "pool_type": "stable",
+    "turnover": 0.035803,
+    "score": 0.2339,
+    "hop_count": 1
+  },
+  {
+    "asset": "yETH:GDYQNEF2UWTK4L6HITMT53MZ6F5QWO3Q4UVE6SCGC4OMEQIZQQDERQFD",
+    "liquidity": 280597.70694520423,
+    "volume_usd": 559.9579515221882,
+    "pool_type": "stable",
+    "turnover": 0.001996,
+    "score": 0.2327,
+    "hop_count": 2
+  },
+  {
+    "asset": "USDGLO:GBBS25EGYQPGEZCGCFBKG4OAGFXU6DSOQBGTHELLJT3HZXZJ34HWS6XV",
+    "liquidity": 39504.055663197105,
+    "volume_usd": 94.08989807709689,
+    "pool_type": "stable",
+    "turnover": 0.002382,
+    "score": 0.2313,
+    "hop_count": 1
+  },
+  {
+    "asset": "XAU:GBCB4WO6J4ET55RWK2SVX76LUQ4PQ7TCDHG2YFILQML7D6XR3HACLXAU",
+    "liquidity": 28977.912384116145,
+    "volume_usd": 171.95419809180564,
+    "pool_type": "constant_product",
+    "turnover": 0.005934,
+    "score": 0.2282,
+    "hop_count": 1
+  },
+  {
+    "asset": "BLND:GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",
+    "liquidity": 46149.96592265478,
+    "volume_usd": 777.8547403184394,
+    "pool_type": "constant_product",
+    "turnover": 0.016855,
+    "score": 0.2224,
+    "hop_count": 2
+  },
+  {
+    "asset": "XCR:GBLJBHWVORDFI4J7CLBDRPECMYT3XO5S6GERXGC74VXOJMZPLI6ZU3S7",
+    "liquidity": 12066.69479554885,
+    "volume_usd": 91.77254685727091,
+    "pool_type": "constant_product",
+    "turnover": 0.007605,
+    "score": 0.2113,
+    "hop_count": 1
+  },
+  {
+    "asset": "EURC:GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM",
+    "liquidity": 65837.48670637641,
+    "volume_usd": 67.74283338918978,
+    "pool_type": "constant_product",
+    "turnover": 0.001029,
+    "score": 0.2053,
+    "hop_count": 2
+  },
+  {
+    "asset": "XTAR:GAORYJ3KBDGIM7FFSKVUJHJ5NEFWIRDIAGGBJBJS7TY6ECZS53257IG4",
+    "liquidity": 25370.68566469768,
+    "volume_usd": 58.69200047732327,
+    "pool_type": "constant_product",
+    "turnover": 0.002313,
+    "score": 0.1884,
+    "hop_count": 2
+  },
+  {
+    "asset": "YBX:GBUYYBXWCLT2MOSSHRFCKMEDFOVSCAXNIEW424GLN666OEXHAAWBDYMX",
+    "liquidity": 10666.601899313804,
+    "volume_usd": 11.13146776379188,
+    "pool_type": "constant_product",
+    "turnover": 0.001044,
+    "score": 0.1716,
+    "hop_count": 2
+  },
+  {
+    "asset": "RAYO:GBPDJLJ23JEKXV5VVDD3FVNPW5XRRZPK6PCHWRIKM2STZ57423B6IXSQ",
+    "liquidity": 5026.432476263293,
+    "volume_usd": 29.58043573643191,
+    "pool_type": "constant_product",
+    "turnover": 0.005885,
+    "score": 0.1612,
+    "hop_count": 2
+  },
+  {
+    "asset": "SCOP:GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ",
+    "liquidity": 1700.8463180002489,
+    "volume_usd": 5.68765763237569,
+    "pool_type": "constant_product",
+    "turnover": 0.003344,
+    "score": 0.1389,
+    "hop_count": 2
+  }
+]
